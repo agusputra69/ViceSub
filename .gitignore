@@ -1,0 +1,11 @@
+# Keep binaries and local secrets out of git history (upload release-assets via GitHub Releases)
+release-assets/
+*.exe
+*.dll
+*.subpack
+*.zip
+*.db
+*.sqlite
+*.bin
+config.json
+.env
