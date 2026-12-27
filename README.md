@@ -3,7 +3,7 @@
   <h1>ViceSub — Subtitle Indonesia GTA VI</h1>
   <p>Installer native Windows ringan dengan 3 mode pemasangan, 3 gaya bahasa, backup SHA-256 otomatis, dan pemulihan English 1-klik.</p>
   <p>
-    <img src="https://img.shields.io/badge/Version-v1.4.1-FF5286?style=flat-square" alt="Version v1.4.1" />
+    <img src="https://img.shields.io/badge/Version-v1.4.2-FF5286?style=flat-square" alt="Version v1.4.2" />
     <img src="https://img.shields.io/badge/Build_Target-Xbox_Series_1.0.2.1-FF9359?style=flat-square" alt="Xbox Series 1.0.2.1" />
     <img src="https://img.shields.io/badge/Platform-Windows_10%2F11_x64-FFD166?style=flat-square&logoColor=110D1A" alt="Windows x64" />
     <img src="https://img.shields.io/badge/Container-VSUB1_AES--256_+_HMAC-221C33?style=flat-square" alt="VSUB1 Encrypted" />
@@ -20,7 +20,7 @@
 ## Tampilan Aplikasi
 
 <p align="center">
-  <img src="assets/vicesub-ui.png" width="820" alt="Antarmuka Utama ViceSub v1.4.1" />
+  <img src="assets/vicesub-ui.png" width="820" alt="Antarmuka Utama ViceSub v1.4.2" />
 </p>
 
 <p align="center">
@@ -73,10 +73,10 @@ Ketiga gaya bahasa menggunakan **basis lengkap yang sama** (seluruh dialog bersi
 | Gaya Bahasa | Overlay Baris | Penjelasan |
 | :--- | ---: | :--- |
 | **Natural / Santai** *(Default)* | Basis penuh | Percakapan sehari-hari santai (`gue/lo` & `aku/kamu`), anti-baku, umpatan wajar. |
-| **Kasar / Raw GTA 18+** | `114.743` baris | Mengandung semua baris bersih ditambah penggantian baris kasar menjadi lebih vulgar tanpa sensor mengikuti suasana GTA. |
-| **Ramah Streamer** | `119.177` baris | Dibersihkan penuh dari umpatan keras (`0` sisa kata umpatan keras di database maupun `2.359` blok RPF terpasang; kata literal anjing hewan tetap dipertahankan). |
+| **Kasar / Raw GTA 18+** | `113.668` baris | Mengandung semua baris bersih ditambah penggantian baris kasar menjadi lebih vulgar tanpa sensor mengikuti suasana GTA. |
+| **Ramah Streamer** | `119.264` baris | Dibersihkan penuh dari umpatan keras (`0` sisa kata umpatan keras Indonesia maupun Inggris di database; kata literal anjing hewan tetap dipertahankan). |
 
-> **Pembaruan QA v1.4.1:** Seluruh `26` baris `qa_failed`, `5` baris mismatch tag RAGE tersembunyi, mistranslasi `"bitch" -> "bini"` (`38` Natural, `99` Raw, baris Streamer terkait, serta `13` variasi akhiran seperti `bining`/`biniere`/`biniing`/`biniwari`), dan kebocoran umpatan keras pada `Ramah Streamer` (baik di overlay maupun `1.536` baris basis Natural) telah diperbaiki penuh.
+> **Pembaruan QA v1.4.2:** Audit menyeluruh `668.413` baris di ketiga tone dengan `6.677` baris diperbaiki: seluruh `635` baris terskip/kembali Inggris (termasuk dialog Lucia yang sempat terlewat), `16/16` kata rusak `"bangat"`, `177` variasi typo `"bangsat"`, `83` kebocoran aksara asing/Cyrillic (`0` tersisa), `4.110` awalan bahasa asing (`In Spanish:` -> `Bahasa Spanyol:`), serta penguatan `1.113` baris Ramah Streamer. QA `Clean Dialog` kini lulus `394.154 / 394.154` (`100%`).
 
 ---
 
@@ -89,7 +89,7 @@ Ketiga gaya bahasa menggunakan **basis lengkap yang sama** (seluruh dialog bersi
 Unduh semua file resmi dari halaman **Releases**:
 
 - `ViceSub-Installer.exe` — Installer native Windows x64 (`430 KB`)
-- `ViceSub-GTA6-ID-v1.4.1.subpack` — Paket terjemahan terenkripsi `VSUB1` (`15,4 MB`)
+- `ViceSub-GTA6-ID-v1.4.2.subpack` — Paket terjemahan terenkripsi `VSUB1` (`15,4 MB`)
 - `LICENSE-libdeflate.txt` — Lisensi MIT untuk `libdeflate v1.27`
 - `SHA256SUMS.txt` — Daftar checksum SHA-256 resmi
 
@@ -97,7 +97,7 @@ Unduh semua file resmi dari halaman **Releases**:
 
 ## Cara Memasang
 
-1. Letakkan `ViceSub-Installer.exe` dan `ViceSub-GTA6-ID-v1.4.1.subpack` di folder yang sama.
+1. Letakkan `ViceSub-Installer.exe` dan `ViceSub-GTA6-ID-v1.4.2.subpack` di folder yang sama.
 2. **Tutup GTA VI dan launcher Anda** terlebih dahulu supaya file `.rpf` tidak terkunci.
 3. Buka `ViceSub-Installer.exe` — folder game dan file `.subpack` akan terdeteksi otomatis (atau klik **Pilih...** jika lokasi berbeda).
 4. Pilih **Mode Pemasangan** (`Clean Dialog`, `Full Translate`, atau `Custom`) dan **Gaya Bahasa** (`Natural`, `Raw GTA 18+`, atau `Ramah Streamer`).
@@ -122,10 +122,10 @@ Unduh semua file resmi dari halaman **Releases**:
 .\ViceSub-Installer.exe --cli-check --game "F:\Grand Theft Auto VI\_game"
 
 # Cek pembaruan di GitHub Releases
-.\ViceSub-Installer.exe --cli-check-update --pack ".\ViceSub-GTA6-ID-v1.4.1.subpack"
+.\ViceSub-Installer.exe --cli-check-update --pack ".\ViceSub-GTA6-ID-v1.4.2.subpack"
 
 # Pasang otomatis (clean-dialogue | full | custom)
-.\ViceSub-Installer.exe --cli-install --game "F:\Grand Theft Auto VI\_game" --pack ".\ViceSub-GTA6-ID-v1.4.1.subpack" --mode full --tone raw
+.\ViceSub-Installer.exe --cli-install --game "F:\Grand Theft Auto VI\_game" --pack ".\ViceSub-GTA6-ID-v1.4.2.subpack" --mode full --tone raw
 
 # Pulihkan ke English asli
 .\ViceSub-Installer.exe --cli-restore --game "F:\Grand Theft Auto VI\_game"
@@ -138,14 +138,14 @@ Unduh semua file resmi dari halaman **Releases**:
 Jalankan perintah ini di PowerShell pada folder tempat kamu mengunduh file rilis, lalu cocokkan hasilnya dengan `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\ViceSub-Installer.exe, .\ViceSub-GTA6-ID-v1.4.1.subpack -Algorithm SHA256
+Get-FileHash .\ViceSub-Installer.exe, .\ViceSub-GTA6-ID-v1.4.2.subpack -Algorithm SHA256
 ```
 
-Checksum rilis **v1.4.1**:
+Checksum rilis **v1.4.2**:
 
 ```text
 41b60f2caab6bffdd5ba360687bd23ca653c0a1235c00380ecffc939b4cd8d75  LICENSE-libdeflate.txt
-cfee86f2ad45f0e04ffaff8fb713ab8e1cf4f36e5cb52f2769598db7fc07cb44  ViceSub-GTA6-ID-v1.4.1.subpack
+069c4f619a85a3714c62f0ac2ba91d1880fc33225aaa425b142bc65363e6c253  ViceSub-GTA6-ID-v1.4.2.subpack
 d5b48f1c1608640973fbe81dc883b4740fc48a24078436ae4355a5cf538b81a6  ViceSub-Installer.exe
 ```
 

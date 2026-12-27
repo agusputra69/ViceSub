@@ -1,5 +1,16 @@
 # Changelog — ViceSub
 
+## v1.4.2 (2026-12-27)
+- **Audit Penuh 3 Tone (668.413 baris) & Perbaikan 6.677 Baris:** Memperbaiki `3.090` baris basis Natural, `3.438` baris overlay Raw/Streamer, serta menyisipkan `149` overlay Streamer baru.
+- **Perbaikan 635 Baris Terskip / Kembali Bahasa Inggris:** Memperbaiki `81` baris basis Natural yang terlewat (termasuk seluruh `37` dialog `story_main` seperti dialog Lucia `"Are you fucking... kidding me.."`, `1` `story_secondary`, `5` `npc_freeroam`, `8` `phone_social`, dan `9` UI/objektif), ditambah `440` overlay Raw dan `114` overlay Streamer yang sempat kembali ke Inggris.
+- **Pembersihan Typo & Kata Rusak:** Memperbaiki `16/16` kata rusak `"bangat"` secara kontekstual (`15` umpatan menjadi `bangsat`/`persetan`/`bodo amat`, `1` penguat menjadi `Bener banget, bro.`), `177` variasi typo `"bangsat"` (`bangsbat`, `bangsatt`, `bangsdat`, `bangsut`, serta Cyrillic `bangsат`), dan ratusan typo kata Indonesia lain (`idot`, `ceweh`, `buruuan`, `ngapalin`, `mulot`, `begu`, `tolon`, `astag`, `bregsek`, `bajinganan`, `anjrot`, `pengeut`, dll.).
+- **Nol Kebocoran Aksara Asing & Awalan Bahasa:** Membersihkan `83` kebocoran karakter Cyrillic, Arab, Thai, Vietnam, dan Ceko (`(B.Š.)`) menjadi `0`, serta memperbaiki `4.110` awalan bahasa asing (`In Spanish:`, `In Italian:`, dll.) menjadi Bahasa Indonesia (`Bahasa Spanyol:`, `Bahasa Italia:`, dll.).
+- **Penguatan Mode Ramah Streamer:** Membersihkan `964` overlay Streamer yang masih meloloskan umpatan dan menambah `149` overlay baru (`0` sisa umpatan keras Indonesia maupun Inggris; kata literal hewan anjing tetap dipertahankan).
+- **Hasil QA v1.4.2 (`VSUB1`):**
+  - `Clean Dialog`: `394.154 / 394.154` baris lulus QA (`100,00%`, `0` error, `0` mismatch tag RAGE).
+  - `Full Translate`: `459.944 / 460.031` baris lulus QA (`99,98%`; `87` sisanya adalah judul lagu radio dan nama properti/komik asli).
+  - Paket `ViceSub-GTA6-ID-v1.4.2.subpack` (`16.180.104` byte, `2.328` resource, `541.886` baris, `raw=113.668` overlay, `streamer=119.264` overlay) lulus dekripsi native `vicesub_core.dll` dan uji tolak tamper (`rc=-4`).
+
 ## v1.4.1 (2026-12-20)
 - **Perbaikan QA Subtitle Penuh:** Memperbaiki seluruh `26` baris `qa_failed` (`11` di basis Natural, `9` di Raw GTA 18+, `6` di Ramah Streamer) dan `5` baris mismatch tag RAGE tersembunyi sehingga tersisa `0` `qa_failed`, `0` CJK leak, `0` karakter rusak, `0` baris kosong, dan `0` mismatch tag.
 - **Perbaikan Mistranslasi `"bitch" -> "bini"`:** Memperbaiki `38` baris Natural dan `99` baris Raw (baris Streamer terkait ikut dibersihkan pada tahap pembersihan overlay) serta `13` variasi akhiran (`bining`, `biniere`, `biniing`, `biniingan`, `biniwari`) menjadi padanan kontekstual (`jalang` / `orang rese`).
