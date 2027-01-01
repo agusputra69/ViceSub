@@ -3,7 +3,7 @@
   <h1>ViceSub — Subtitle Indonesia GTA VI</h1>
   <p>Installer native Windows ringan dengan 3 mode pemasangan, 3 gaya bahasa, backup SHA-256 otomatis, dan pemulihan English 1-klik.</p>
   <p>
-    <img src="https://img.shields.io/badge/Version-v1.4.2-FF5286?style=flat-square" alt="Version v1.4.2" />
+    <img src="https://img.shields.io/badge/Version-v1.4.3-FF5286?style=flat-square" alt="Version v1.4.3" />
     <img src="https://img.shields.io/badge/Build_Target-Xbox_Series_1.0.2.1-FF9359?style=flat-square" alt="Xbox Series 1.0.2.1" />
     <img src="https://img.shields.io/badge/Platform-Windows_10%2F11_x64-FFD166?style=flat-square&logoColor=110D1A" alt="Windows x64" />
     <img src="https://img.shields.io/badge/Container-VSUB1_AES--256_+_HMAC-221C33?style=flat-square" alt="VSUB1 Encrypted" />
@@ -20,7 +20,7 @@
 ## Tampilan Aplikasi
 
 <p align="center">
-  <img src="assets/vicesub-ui.png" width="820" alt="Antarmuka Utama ViceSub v1.4.2" />
+  <img src="assets/vicesub-ui.png" width="820" alt="Antarmuka Utama ViceSub v1.4.3" />
 </p>
 
 <p align="center">
@@ -44,25 +44,25 @@
 
 ## Mode Pemasangan
 
-| Mode | Cakupan Kategori | Hasil Uji v1.4.1 | Cocok Untuk |
+| Mode | Cakupan Kategori | Hasil Uji v1.4.3 | Cocok Untuk |
 | :--- | :--- | :--- | :--- |
-| **Clean Dialog** *(Default)* | Cerita Utama, Cerita Sampingan, NPC & Freeroam, Minigame | `1.894` tabel, `469.901` baris (`34` fallback English, `0` error) | Pemain yang ingin percakapan Indo tetapi Menu, HUD, Objektif Misi, dan nama item tetap English |
-| **Full Translate** | Semua 8 kategori termasuk Objektif Misi, Menu & UI, Ponsel & Medsos, Item & Toko | `2.247 / 2.327` tabel (`96,6%`), `521.456` baris (`80` fallback English, `0` error) | Pemain yang ingin hampir seluruh teks game ikut Bahasa Indonesia |
+| **Clean Dialog** *(Default)* | Cerita Utama, Cerita Sampingan, NPC & Freeroam, Minigame | `1.900` tabel, `480.237` baris (`99,21%` dialog, `29` fallback English, `0` error) | Pemain yang ingin percakapan Indo tetapi Menu, HUD, Objektif Misi, dan nama item tetap English |
+| **Full Translate** | Semua 8 kategori termasuk Objektif Misi, Menu & UI, Ponsel & Medsos, Item & Toko | `2.328` tabel, `532.338 / 542.321` baris (`98,16%`, `0` error) | Pemain yang ingin hampir seluruh teks game ikut Bahasa Indonesia |
 | **Custom** | Bebas centang sendiri dari 8 kategori | Sesuai pilihan | Kombinasi spesifik (mis. dialog + Objektif Misi + Ponsel, tapi Menu Pause tetap English) |
 
 ### Rincian 8 Kategori pada Paket `.subpack`
 
 | Kategori | Tabel | Baris Terjemahan | Default Clean Dialog |
 | :--- | ---: | ---: | :---: |
-| Cerita Utama (`story_main`) | 465 | 139.687 | Ya |
-| Cerita Sampingan (`story_secondary`) | 741 | 101.095 | Ya |
-| NPC & Freeroam (`npc_freeroam`) | 716 | 241.187 | Ya |
+| Cerita Utama (`story_main`) | 466 | 139.882 | Ya |
+| Cerita Sampingan (`story_secondary`) | 741 | 101.172 | Ya |
+| NPC & Freeroam (`npc_freeroam`) | 716 | 241.302 | Ya |
 | Minigame (`minigame`) | 5 | 1.688 | Ya |
-| Objektif Misi (`mission_objectives`) | 285 | 9.274 | Tidak |
-| Menu & UI (`ui_menus`) | 4 | 24.543 | Tidak |
-| Ponsel & Medsos (`phone_social`) | 5 | 16.093 | Tidak |
-| Item & Toko (`items_shops`) | 106 | 8.234 | Tidak |
-| **Total** | **2.327** | **541.801** | — |
+| Objektif Misi (`mission_objectives`) | 285 | 9.300 | Tidak |
+| Menu & UI (`ui_menus`) | 4 | 24.600 | Tidak |
+| Ponsel & Medsos (`phone_social`) | 5 | 16.140 | Tidak |
+| Item & Toko (`items_shops`) | 106 | 8.237 | Tidak |
+| **Total** | **2.328** | **542.321** | — |
 
 ---
 
@@ -73,10 +73,10 @@ Ketiga gaya bahasa menggunakan **basis lengkap yang sama** (seluruh dialog bersi
 | Gaya Bahasa | Overlay Baris | Penjelasan |
 | :--- | ---: | :--- |
 | **Natural / Santai** *(Default)* | Basis penuh | Percakapan sehari-hari santai (`gue/lo` & `aku/kamu`), anti-baku, umpatan wajar. |
-| **Kasar / Raw GTA 18+** | `113.668` baris | Mengandung semua baris bersih ditambah penggantian baris kasar menjadi lebih vulgar tanpa sensor mengikuti suasana GTA. |
-| **Ramah Streamer** | `119.264` baris | Dibersihkan penuh dari umpatan keras (`0` sisa kata umpatan keras Indonesia maupun Inggris di database; kata literal anjing hewan tetap dipertahankan). |
+| **Kasar / Raw GTA 18+** | `113.132` baris | Mengandung semua baris bersih ditambah penggantian baris kasar menjadi lebih vulgar tanpa sensor mengikuti suasana GTA. |
+| **Ramah Streamer** | `119.191` baris | Dibersihkan penuh dari umpatan keras (`0` sisa kata umpatan keras Indonesia maupun Inggris di database; kata literal anjing hewan tetap dipertahankan). |
 
-> **Pembaruan QA v1.4.2:** Audit menyeluruh `668.413` baris di ketiga tone dengan `6.677` baris diperbaiki: seluruh `635` baris terskip/kembali Inggris (termasuk dialog Lucia yang sempat terlewat), `16/16` kata rusak `"bangat"`, `177` variasi typo `"bangsat"`, `83` kebocoran aksara asing/Cyrillic (`0` tersisa), `4.110` awalan bahasa asing (`In Spanish:` -> `Bahasa Spanyol:`), serta penguatan `1.113` baris Ramah Streamer. QA `Clean Dialog` kini lulus `394.154 / 394.154` (`100%`).
+> **Pembaruan v1.4.3:** Perbaikan besar kualitas terjemahan (`3.373` basis + `6.671` overlay + `8` perbaikan grammar/label aksi seperti `Loot` -> `Jarah`, `Drop` -> `Jatuhkan`, `Heal` -> `Pulihkan`, dan frasa harfiah), pemadatan teks overflow `-122 KB` UTF-8 sehingga cakupan dialog naik ke `99,21%` (termasuk `bil_pick` & `int_priso` 100% Indo), perbaikan DPI UI pada panel **Gaya Bahasa** agar judul tidak terpotong, serta penambahan footer copyright resmi.
 
 ---
 
@@ -86,21 +86,21 @@ Ketiga gaya bahasa menggunakan **basis lengkap yang sama** (seluruh dialog bersi
 - **Runtime:** .NET Framework 4.8 (sudah terpasang bawaan di Windows 10/11 modern)
 - **Target Game:** GTA VI Xbox Series build `1.0.2.1` (ramah semua launcher: VODKA, AMER, Whiskey, VictorySuspect, dll.)
 
-Unduh semua file resmi dari halaman **Releases**:
+Unduh file resmi dari halaman **Releases** (`v1.4.3`):
 
-- `ViceSub-Installer.exe` — Installer native Windows x64 (`430 KB`)
-- `ViceSub-GTA6-ID-v1.4.2.subpack` — Paket terjemahan terenkripsi `VSUB1` (`15,4 MB`)
-- `LICENSE-libdeflate.txt` — Lisensi MIT untuk `libdeflate v1.27`
-- `SHA256SUMS.txt` — Daftar checksum SHA-256 resmi
+- `ViceSub-Installer.exe` — Installer native Windows x64 (`431 KB`) **(Wajib)**
+- `ViceSub-GTA6-ID-v1.4.3.subpack` — Paket terjemahan terenkripsi `VSUB1` (`15,4 MB`) **(Wajib)**
+- `LICENSE-libdeflate.txt` — Lisensi MIT untuk `libdeflate v1.27` *(Opsional)*
+- `SHA256SUMS.txt` — Daftar checksum SHA-256 resmi *(Opsional, untuk verifikasi integritas)*
 
 ---
 
 ## Cara Memasang
 
-1. Letakkan `ViceSub-Installer.exe` dan `ViceSub-GTA6-ID-v1.4.2.subpack` di folder yang sama.
-2. **Tutup GTA VI dan launcher Anda** terlebih dahulu supaya file `.rpf` tidak terkunci.
-3. Buka `ViceSub-Installer.exe` — folder game dan file `.subpack` akan terdeteksi otomatis (atau klik **Pilih...** jika lokasi berbeda).
-4. Pilih **Mode Pemasangan** (`Clean Dialog`, `Full Translate`, atau `Custom`) dan **Gaya Bahasa** (`Natural`, `Raw GTA 18+`, atau `Ramah Streamer`).
+1. Unduh **`ViceSub-Installer.exe`** dan **`ViceSub-GTA6-ID-v1.4.3.subpack`** lalu letakkan keduanya di **folder yang sama**.
+2. **Tutup GTA VI dan launcher Anda** (VODKA, AMER, Whiskey, VictorySuspect, dll.) terlebih dahulu supaya file `.rpf` tidak terkunci.
+3. Buka `ViceSub-Installer.exe` — folder game (`_game`) dan file `.subpack` akan terdeteksi otomatis (atau klik **Pilih...** jika lokasi berbeda).
+4. Pilih **Mode Pemasangan** (`Clean Dialog`, `Full Translate`, atau `Custom`) dan **Gaya Bahasa** (`Natural / Santai`, `Kasar / Raw GTA 18+`, atau `Ramah Streamer`).
 5. Klik **Pasang Subtitle** dan tunggu sekitar 10–20 detik hingga popup sukses muncul.
 6. Buka **launcher Anda** lalu klik **Play**. Pastikan opsi **Subtitles** di menu `Settings -> Display` dalam game dalam keadaan **ON**.
 
@@ -122,10 +122,10 @@ Unduh semua file resmi dari halaman **Releases**:
 .\ViceSub-Installer.exe --cli-check --game "F:\Grand Theft Auto VI\_game"
 
 # Cek pembaruan di GitHub Releases
-.\ViceSub-Installer.exe --cli-check-update --pack ".\ViceSub-GTA6-ID-v1.4.2.subpack"
+.\ViceSub-Installer.exe --cli-check-update --pack ".\ViceSub-GTA6-ID-v1.4.3.subpack"
 
 # Pasang otomatis (clean-dialogue | full | custom)
-.\ViceSub-Installer.exe --cli-install --game "F:\Grand Theft Auto VI\_game" --pack ".\ViceSub-GTA6-ID-v1.4.2.subpack" --mode full --tone raw
+.\ViceSub-Installer.exe --cli-install --game "F:\Grand Theft Auto VI\_game" --pack ".\ViceSub-GTA6-ID-v1.4.3.subpack" --mode clean-dialogue --tone natural
 
 # Pulihkan ke English asli
 .\ViceSub-Installer.exe --cli-restore --game "F:\Grand Theft Auto VI\_game"
@@ -138,15 +138,15 @@ Unduh semua file resmi dari halaman **Releases**:
 Jalankan perintah ini di PowerShell pada folder tempat kamu mengunduh file rilis, lalu cocokkan hasilnya dengan `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\ViceSub-Installer.exe, .\ViceSub-GTA6-ID-v1.4.2.subpack -Algorithm SHA256
+Get-FileHash .\ViceSub-Installer.exe, .\ViceSub-GTA6-ID-v1.4.3.subpack -Algorithm SHA256
 ```
 
-Checksum rilis **v1.4.2**:
+Checksum rilis **v1.4.3**:
 
 ```text
 41b60f2caab6bffdd5ba360687bd23ca653c0a1235c00380ecffc939b4cd8d75  LICENSE-libdeflate.txt
-069c4f619a85a3714c62f0ac2ba91d1880fc33225aaa425b142bc65363e6c253  ViceSub-GTA6-ID-v1.4.2.subpack
-d5b48f1c1608640973fbe81dc883b4740fc48a24078436ae4355a5cf538b81a6  ViceSub-Installer.exe
+9b3fbb3b92c2d32673d1d6d4d0ad276955246f72232b00ca96a82436c73b5249  ViceSub-GTA6-ID-v1.4.3.subpack
+82adac3ff0cd928a9335538cf4001518e54560d7c1c4a393897d0c6ecd9139e6  ViceSub-Installer.exe
 ```
 
 ---

@@ -1,5 +1,14 @@
 # Changelog — ViceSub
 
+## v1.4.3 (2027-01-01)
+- **Perbaikan UI DPI & Footer Copyright (`ViceSub-Installer.exe`):** Memperbaiki posisi dan tinggi judul pada kontrol `DarkRadioOption` di panel **Gaya Bahasa** agar tidak terpotong atau tertimpa teks deskripsi pada DPI 125%–150%, serta menambahkan footer copyright resmi di bagian bawah aplikasi.
+- **Perbaikan Besar Kualitas Terjemahan & Grammar:** Memperbaiki `3.373` baris basis Natural, `6.671` overlay Raw/Streamer, serta `8` perbaikan grammar dan label aksi kontekstual (`Loot` -> `Jarah`, `Drop` -> `Jatuhkan`, `Heal` -> `Pulihkan`, `Use` -> `Pakai`, `Drive` -> `Kemudikan`, frasa harfiah `kiss my ass` -> `persetan`, dan typo `Dan-la-gi pula`).
+- **Pemadatan Overflow & Peningkatan Cakupan RPF:** Memangkas `-122 KB` UTF-8 pada tabel padat serta memperluas kurva scan packer (`topPcts`) di installer sehingga jumlah tabel overflow turun dari `296` ke `165` dan tabel cerita penting (`bil_pick`, `int_priso`) mencapai `100%` Bahasa Indonesia.
+- **Hasil Uji v1.4.3 (`VSUB1`):**
+  - `Clean Dialog (Natural)`: `1.900` tabel, `480.237` baris (`99,21%` dialog, `0` error).
+  - `Full Translate (Natural)`: `532.338 / 542.321` baris (`98,16%` total, `0` error).
+  - Paket `ViceSub-GTA6-ID-v1.4.3.subpack` (`16.139.784` byte, `2.328` resource, `542.321` baris, `raw=113.132` overlay, `streamer=119.191` overlay) lulus dekripsi native `vicesub_core.dll` dan uji tolak tamper (`rc=-4`).
+
 ## v1.4.2 (2026-12-27)
 - **Audit Penuh 3 Tone (668.413 baris) & Perbaikan 6.677 Baris:** Memperbaiki `3.090` baris basis Natural, `3.438` baris overlay Raw/Streamer, serta menyisipkan `149` overlay Streamer baru.
 - **Perbaikan 635 Baris Terskip / Kembali Bahasa Inggris:** Memperbaiki `81` baris basis Natural yang terlewat (termasuk seluruh `37` dialog `story_main` seperti dialog Lucia `"Are you fucking... kidding me.."`, `1` `story_secondary`, `5` `npc_freeroam`, `8` `phone_social`, dan `9` UI/objektif), ditambah `440` overlay Raw dan `114` overlay Streamer yang sempat kembali ke Inggris.
